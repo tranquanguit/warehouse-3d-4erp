@@ -1,0 +1,8 @@
+{
+  "name": "@sapwm3d/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/app/index.ts",
+  "types": "./src/app/index.ts"
+}
